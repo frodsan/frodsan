@@ -9,8 +9,9 @@ I'm a Senior Software Engineer at [Pennylane](https://www.pennylane.com). I work
 I've worked with Ruby and PostgreSQL since 2011, and they are still my favorite tools. Lately I'm learning to work better with AI, and learning Rust.
 I keep short notes on things I learn in [TIL](https://github.com/frodsan/TIL).
 
-#### Skills
+#### Tools I work with
 
 <p>
   <img src="https://skillicons.dev/icons?i=ruby,rails,postgres,redis" alt="Ruby, Rails, PostgreSQL, Redis" />
+  <img src="icons/claude.svg" alt="Claude" width="48" height="48" />
 </p>
