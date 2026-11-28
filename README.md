@@ -7,6 +7,6 @@ I'm a Senior Software Engineer at [Pennylane](https://www.pennylane.com). I work
 - Setting up [PgDog](https://github.com/pgdogdev/pgdog) as our connection pooler and query router.
 - Before Pennylane, building product features in Go at [Vipps](https://vipps.no), the payment app loved by Norwegians.
 
-I've worked with Ruby and PostgreSQL since 2011, and they are still my favorite tools. Like many, I no longer write code by hand. AI writes most of it now, and I use the time to pick up Rust and go deeper into PostgreSQL and database internals.
+I've worked with Ruby and PostgreSQL since 2011, and they are still my favorite tools. Like many, I no longer write code by hand. AI writes most of it now, and I'm spending the extra time on Rust and PostgreSQL internals.
 
 I keep short notes on things I learn in [TIL](https://github.com/frodsan/TIL).
