@@ -1,6 +1,6 @@
 ### Hi, I'm Francesco 👋
 
-I'm a Senior Software Engineer at [Pennylane](https://www.pennylane.com). I live in Bordeaux, France. I work on scaling and database projects. Recent work:
+I'm a Senior Software Engineer at [Pennylane](https://www.pennylane.com). I work on scaling and database projects. Recent work:
 
 - Sharding our main PostgreSQL database.
 - Splitting our biggest table.
