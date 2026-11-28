@@ -12,6 +12,5 @@ I keep short notes on things I learn in [TIL](https://github.com/frodsan/TIL).
 #### Tools I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ruby,rails,postgres,redis" alt="Ruby, Rails, PostgreSQL, Redis" />
-  <img src="icons/claude.svg" alt="Claude" width="48" height="48" />
+  <img src="icons/tools.svg" alt="Ruby, Rails, PostgreSQL, Redis, Claude" />
 </p>
