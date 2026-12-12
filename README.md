@@ -8,6 +8,6 @@ Today I'm a Senior Software Engineer at [Pennylane](https://www.pennylane.com/fr
 - Splitting our biggest table: 2.5B rows, 80 columns and 34 indexes.
 - Setting up [PgDog](https://github.com/pgdogdev/pgdog) as our connection pooler and query router.
 
-I don't write much code by hand anymore. I kind of miss it, so I've started learning Rust.
+I don't write much code by hand anymore, and I kind of miss it, so I've started picking up Rust.
 
 I also write short notes about what I learn in [TIL](https://frodsan.github.io).
